@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LA + SF festival guide 2027</title>
+<meta name="claude:search" content="A guide to 34 indie film festivals in Los Angeles and the San Francisco Bay Area for 2027, plus filmmaker events. Browse festivals by deadline, genre and region, save favorites with a star, track each submission's status on a colour-coded board, and tick off a checklist of what each festival requires. Bold red marquee-style design, like a film festival programme or submission tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0a0a);--ink:light-dark(#0a0a0a,#f5f5f5);--soft:light-dark(#5e5e5e,#b3b3b3);--red:#ff8370;--red2:light-dark(#c2412c,#ff9d8c);--yel:#ffb3a5;--blk:#0a0a0a;--card:light-dark(#f6f6f6,#151515);--line:light-dark(#e3e3e3,#2b2b2b);--chip:light-dark(#ffe4de,#2b1915)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:.3px}
+a{color:var(--red2)}
+button,select,input,textarea{font:inherit;font-size:16px}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.muted{color:var(--soft)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--blk);color:#fff;padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;min-height:56px;scrollbar-width:none}
+@media(max-width:640px){nav .wrap{flex-wrap:wrap;row-gap:0;padding-bottom:6px}nav b{width:100%;padding-top:12px}nav a{padding:8px 10px;font-size:15px}}
+nav b{flex:none;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;margin-right:auto;white-space:nowrap;padding-right:12px}
+nav a{flex:none;color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+nav a[aria-current=page]{background:var(--red);color:var(--blk)}
+nav a span{background:var(--red);color:var(--blk);border-radius:99px;font-size:12px;padding:0 7px;margin-left:6px}
+nav a[aria-current=page] span{background:var(--blk);color:var(--red)}
+</style>
+<nav><div class="wrap">
+<b>Festival Run '27</b>
+<a href="#home" data-v="home">Home</a>
+<a href="#festivals" data-v="festivals">Festivals</a>
+<a href="#saved" data-v="saved">Saved <span id="nSaved">0</span></a>
+<a href="#board" data-v="board">Status board</a>
+<a href="#prep" data-v="prep">Prep <span id="nRem" hidden>0</span></a>
+<a href="#events" data-v="events">Events</a>
+</div></nav>
+
+<main>
+
+<section id="v-home" class="view">
+<style>
+.hero{background:var(--blk);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero p{max-width:52ch;font-size:17px}
+.stats{display:flex;flex-wrap:wrap;gap:24px;margin-top:22px}
+.stats div{font-size:14px}.stats strong{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:44px;line-height:1;color:var(--red)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:10px;border:0;font-weight:700;text-decoration:none}
+.btn.y{background:var(--red);color:var(--blk)}.btn.w{background:#fff;color:var(--blk)}
+.ticket{background:#fff;color:var(--blk);border-radius:18px;padding:18px 18px 10px;box-shadow:0 14px 0 var(--red);position:relative}
+.ticket h2{font-size:26px;color:#c2412c}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:var(--blk);transform:translateY(-50%)}
+.ticket::before{left:-13px}.ticket::after{right:-13px}
+.dl{display:grid;grid-template-columns:minmax(0,1fr) 72px;gap:4px 12px;align-items:center;padding:9px 0;border-top:1px dashed #d6d6d6}
+.dl a{color:var(--blk);font-weight:600;text-decoration:none;font-size:15px}
+.dl .bar{grid-column:1/-1;height:8px;border-radius:9px;background:#ececec;overflow:hidden}
+.dl .bar i{display:block;height:100%;background:var(--red)}
+.dl .d{text-align:right;font-weight:700;font-size:14px}
+.dl small{grid-column:1/-1;color:#5e5e5e;font-size:13px;margin-top:-4px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.lists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.lists article{border-radius:16px;padding:20px;color:#fff}
+.lists h3{font-size:30px}
+.lists ul{margin:12px 0 0;padding:0;list-style:none}
+.lists li{padding:6px 0;border-top:1px solid rgba(255,255,255,.25);font-size:15px}
+.lists li button{all:unset;cursor:pointer;font-weight:600}
+.lists li button:focus-visible{outline:2px solid #fff}
+.lists p{margin:6px 0 0;font-size:14px;opacity:.9}
+@media(max-width:860px){.lists{grid-template-columns:minmax(0,1fr)}}
+.sec h2{font-size:clamp(30px,4vw,42px);margin-bottom:6px}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.how div{background:var(--card);border-radius:14px;padding:16px}
+.how b{display:block;font-size:17px;margin-bottom:4px}
+@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<div class="hero band"><div class="wrap">
+<div>
+<h1>Your 2027 festival run, LA to SF</h1>
+<p>34 indie film festivals across Los Angeles and the Bay Area — deadlines, fees, rules and prizes in one place. Save the ones you want, check off what each needs, and track every submission from planning to approved.</p>
+<div class="stats">
+<div><strong id="sFest">34</strong>festivals</div>
+<div><strong id="sOpen">0</strong>open for entries</div>
+<div><strong id="sWeek">0</strong>deadlines in 30 days</div>
+</div>
+<div class="cta"><a class="btn y" href="#festivals">Browse festivals</a><a class="btn w" href="#saved">My saved list</a></div>
+</div>
+<div class="ticket"><h2>Next deadlines</h2><div id="nextDl"></div></div>
+</div></div>
+
+<div class="band sec"><div class="wrap">
+<h2>Start with a shortlist</h2>
+<p class="muted">Ten picks each for horror, drama, and the festivals most open to new filmmakers. Tap a name to open it.</p>
+<div class="lists" id="lists" style="margin-top:16px"></div>
+</div></div>
+
+<div class="band sec" style="background:var(--card)"><div class="wrap">
+<h2>How to use this guide</h2>
+<div class="how">
+<div><b>1. Find</b>Filter by region, genre list or open status, and search by name.</div>
+<div><b>2. Save</b>Tap the star on any festival to add it to your saved list.</div>
+<div><b>3. Prep</b>Each saved festival gets a checklist of exactly what it asks for.</div>
+<div><b>4. Track</b>Set a status — Applied, Pending, Approved — and watch the board.</div>
+</div>
+<p class="muted" style="font-size:14px;margin-top:14px" id="saveNote">Your saves, statuses, checklists, notes and kit are private to you.</p>
+<p class="muted" style="font-size:13px">Researched Dec 15, 2026 from each festival's FilmFreeway page and website. Dates marked "expected" follow last year's schedule — always confirm on the festival's page before paying.</p>
+</div></div>
+</section>
+
+<section id="v-festivals" class="view" hidden>
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 18px}
+.tools input,.tools select{min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px}
+.tools input{flex:1 1 220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.fc{background:var(--card);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px;border:2px solid transparent}
+.fc.on{border-color:var(--red)}
+.fc header{display:flex;gap:10px;align-items:flex-start}
+.fc h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:18px;line-height:1.25;flex:1}
+.star{width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--red2);font-size:22px;line-height:1;flex:none}
+.star[aria-pressed=true]{background:var(--red);color:var(--blk);border-color:var(--red)}
+.meta{font-size:14px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+.key{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:14px}
+.key div{background:var(--bg);border-radius:10px;padding:8px 10px}
+.key strong{display:block;font-size:16px}
+.fc details{font-size:15px}
+.fc summary{cursor:pointer;font-weight:700;color:var(--red2);min-height:36px;display:flex;align-items:center}
+.fc dl{margin:6px 0 0}.fc dt{font-weight:700;margin-top:8px}.fc dd{margin:2px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.links a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:9px;background:var(--chip);text-decoration:none;font-weight:600;font-size:14px}
+.links a.sub{background:var(--red);color:var(--blk)}
+.stSel{min-height:40px;border-radius:9px;border:2px solid var(--line);padding:0 8px;font-weight:600}
+.empty{padding:28px;border-radius:16px;background:var(--card);text-align:center}
+</style>
+<div class="band"><div class="wrap">
+<h2 style="font-size:clamp(32px,4vw,44px)">All festivals</h2>
+<div class="tools">
+<input id="q" type="search" placeholder="Search festivals, genres, cities" aria-label="Search festivals">
+<select id="fRegion" aria-label="Region"><option value="">LA + SF</option><option value="LA">Los Angeles</option><option value="SF">SF Bay Area</option></select>
+<select id="fList" aria-label="List"><option value="">All genres</option><option value="horror">Horror picks</option><option value="drama">Drama picks</option><option value="easy">Easiest to get into</option></select>
+<select id="fOpen" aria-label="Entry status"><option value="">Any entry status</option><option value="open">Open now</option><option value="soon">Opening soon</option></select>
+<select id="fSort" aria-label="Sort"><option value="date">Sort by festival date</option><option value="dl">Sort by next deadline</option></select>
+</div>
+<div class="grid" id="grid"></div>
+</div></div>
+</section>
+
+<section id="v-saved" class="view" hidden>
+<style>
+.sv{display:grid;gap:16px}
+.sc{background:var(--card);border-radius:16px;padding:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px}
+@media(max-width:760px){.sc{grid-template-columns:minmax(0,1fr)}}
+.sc h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:20px;line-height:1.25}
+.prog{height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin:10px 0 4px}
+.prog i{display:block;height:100%;background:var(--red);transition:width .3s}
+.cl{list-style:none;margin:0;padding:0}
+.cl h4{margin:10px 0 4px;font-size:13px;color:var(--soft);font-weight:700}
+.cl label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line);cursor:pointer;font-size:15px}
+.cl input{width:22px;height:22px;accent-color:var(--red);flex:none;margin-top:1px}
+.cl label.done span{text-decoration:line-through;color:var(--soft)}
+.sc textarea{width:100%;min-height:70px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;margin-top:8px}
+.stBtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.stBtns button{min-height:40px;border-radius:99px;border:2px solid transparent;padding:0 12px;font-weight:600;font-size:14px;opacity:.55}
+.stBtns button[aria-pressed=true]{opacity:1;border-color:var(--ink)}
+.svbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:16px}
+.panel{background:var(--card);border-radius:16px;padding:16px;border-top:4px solid var(--red)}
+.panel h4,.prep h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:16px;margin:0 0 8px}
+.rm{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.rm:first-child{border-top:0}
+.rm i{flex:none;width:10px;height:10px;border-radius:50%;margin-top:5px;background:var(--soft)}
+.rm.hot i{background:var(--red)}.rm a{color:inherit}
+.bud{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;font-size:15px}
+.bud input{width:96px;min-height:40px;border-radius:9px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 8px;margin-left:4px}
+.btn.sm{min-height:40px;font-size:14px;padding:0 12px;background:var(--red);color:var(--blk);border:0;cursor:pointer}
+.btn.ghost{background:var(--chip);color:var(--ink)}
+.panel textarea{width:100%;min-height:80px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;margin-top:6px;font-size:13px}
+.fds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.fds label{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;color:var(--soft)}
+.fds input,.fds select{min-height:40px;border-radius:9px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 8px;font-size:15px;font-weight:400;width:100%}
+.fds .wide{grid-column:1/-1}
+</style>
+<div class="band"><div class="wrap">
+<h2 style="font-size:clamp(32px,4vw,44px)">My saved festivals</h2>
+<p class="muted">Everything each festival needs, ticked off as you go. Status buttons update your board.</p>
+<div class="svbar">
+<div class="panel"><h4>Reminders</h4><div id="rem"></div></div>
+<div class="panel"><h4>Fee budget</h4><div class="bud"><label>Budget $<input id="budget" type="number" min="0" inputmode="decimal" aria-label="Fee budget in dollars"></label><span>Spent <b id="spent">$0</b></span></div><div class="prog"><i id="budBar" style="width:0%"></i></div><p class="meta" id="budNote" style="margin:0"></p></div>
+<div class="panel"><h4>Your data</h4>
+<div class="links"><button class="btn sm" id="exp">Export backup</button><button class="btn sm ghost" id="cpy">Copy backup</button><label class="btn sm ghost" for="impFile">Import file</label><input type="file" id="impFile" accept=".json,application/json" hidden><button class="btn sm ghost" id="ics">Deadlines to calendar</button></div>
+<details style="margin-top:8px"><summary>Paste a backup instead</summary><textarea id="impText" placeholder="Paste backup text here" aria-label="Backup text"></textarea><button class="btn sm" id="impGo" style="margin-top:6px">Import pasted backup</button></details>
+<p class="meta" id="dataMsg" role="status" style="margin:6px 0 0">Backups hold your saves, statuses, checklists, notes and release kit. Importing replaces matching festivals.</p></div>
+</div>
+<div class="sv" id="saved" style="margin-top:16px"></div>
+</div></div>
+</section>
+
+<section id="v-board" class="view" hidden>
+<style>
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:12px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
+.col{border-radius:14px;padding:10px;background:var(--card);scroll-snap-align:start;min-height:200px}
+.col h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center;padding:6px 8px;border-radius:9px;margin-bottom:8px}
+.tk{background:var(--bg);border-radius:10px;padding:10px;margin-bottom:8px;font-size:14px;border:1px solid var(--line)}
+.tk b{display:block;font-size:15px;line-height:1.3}
+.tk button{margin-top:8px;min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:13px;font-weight:600;padding:0 10px}
+</style>
+<div class="band"><div class="wrap">
+<h2 style="font-size:clamp(32px,4vw,44px)">Status board</h2>
+<p class="muted">Your saved festivals by where they stand. Tap "Next stage" to move one along, or change it from the Saved tab.</p>
+<div class="board" id="board" style="margin-top:16px"></div>
+</div></div>
+</section>
+
+<section id="v-prep" class="view" hidden>
+<style>
+.prep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-top:16px;align-items:start}
+.prep article{background:var(--card);border-radius:16px;padding:18px}
+.prep ol,.prep ul{margin:0;padding-left:20px}.prep li{padding:4px 0;font-size:15px}
+.tiers{display:grid;gap:8px}.tiers div{border-radius:10px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);font-size:14px}
+.tiers b{display:block;font-size:15px}
+</style>
+<div class="band"><div class="wrap">
+<h2 style="font-size:clamp(32px,4vw,44px)">Get ready</h2>
+<p class="muted">Your release kit, the plan for the run, and what to do once you're in. Kit checkboxes save with the rest of your data.</p>
+<div class="prep">
+<article style="border-top:4px solid var(--red)"><h3>Reminders</h3><div id="rem2"></div></article>
+<article><h3>Release kit <span class="meta" id="kitPc"></span></h3><div class="prog"><i id="kitBar" style="width:0%"></i></div><div class="cl" id="kit"></div></article>
+<article><h3>Before you submit anywhere</h3><ul>
+<li>Pick your world premiere target first. Premiere status can be spent only once.</li>
+<li>No public online version until the run ends. Share private, password-protected links only.</li>
+<li>Submit at earlybird deadlines. Late fees often cost 30–50% more.</li>
+<li>Set a fee budget up front, around 10–15% of the film's budget.</li>
+<li>Read each festival's rules for runtime, premiere status and completion date.</li>
+<li>Log every submission's date, number and decision date on the Saved tab.</li></ul></article>
+<article><h3>Build your list in tiers</h3><p class="meta" style="margin-top:0">Set a tier on each saved festival. Aim for a mix, roughly 25–40 submissions over 9–12 months.</p><div class="tiers">
+<div><b>Reach</b>Oscar- or BAFTA-qualifying and top genre fests, e.g. HollyShorts, LA Shorts, Screamfest. Submit these first.</div>
+<div><b>Core</b>Strong community and genre fests, e.g. Dances With Films, Salute Your Shorts, Sherman Oaks.</div>
+<div><b>Safety</b>Welcoming, lower-fee fests, e.g. NFMLA, Film Invasion L.A. Fill these in once results come back.</div></div></article>
+<article><h3>When you get in</h3><ol>
+<li>Post the selection with the laurel and tag the festival.</li>
+<li>Add the laurel to your poster and FilmFreeway page.</li>
+<li>Submit to your next tier, and mention the selection where cover letters are allowed.</li>
+<li>Get the lineup and list programmers, jurors and filmmakers to meet.</li>
+<li>Go to every panel and mixer; collect contacts.</li>
+<li>Follow up within 48 hours and thank the programmer by name.</li></ol><p class="meta">Set a festival to Approved and its own "once you're in" checklist appears on the Saved tab.</p></article>
+<article><h3>After the run</h3><ul>
+<li>Collect laurels, awards and reviews into a one-page press sheet.</li>
+<li>Pitch an online premiere 6–8 weeks before the run ends: Short of the Week, Vimeo Staff Picks, Omeleto, Alter, NoBudge.</li>
+<li>Pitch press only around news: a selection, an award, the premiere date.</li>
+<li>Use the laurels in lab, fellowship and manager outreach.</li></ul></article>
+</div>
+</div></div>
+</section>
+
+<section id="v-events" class="view" hidden>
+<style>
+.ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:16px}
+.ev article{background:var(--card);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.ev h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:17px;line-height:1.3}
+.ev a.btn{background:var(--red);color:var(--blk);align-self:flex-start;margin-top:auto;min-height:40px;font-size:14px}
+</style>
+<div class="band"><div class="wrap">
+<h2 style="font-size:clamp(32px,4vw,44px)">LA filmmaker events</h2>
+<p class="muted">Screenings, mixers, markets and conferences. Monthly ones first, then by date. "Expected" dates follow last year's schedule.</p>
+<div class="ev" id="ev"></div>
+</div></div>
+</section>
+</main>
+
+<footer class="band" style="background:var(--blk);color:#fff;border-top:4px solid var(--red);font-size:14px"><div class="wrap">Festival Run '27 · LA + SF indie festival guide · Data checked Dec 15, 2026 — confirm deadlines and fees on each festival's own page.</div></footer>
+
+<script>
+{
+const F=[
+{id:"nfmla",n:"NewFilmmakers LA (NFMLA)",r:"LA",w:"LA – Downtown (South Park Center)",g:"All genres",d:"Monthly, year-round",o:1,s:"rolling",dl:"2026-12-31",fee:"$55",lad:"Seasonal deadlines; Winter Dec 31 · $55 per season.",why:"Monthly red-carpet screenings with director Q&As, InFocus programs and annual Best of NFMLA awards. Great for getting a screening fast.",rules:"Finished within 12 months of submitting; no scripts or works-in-progress. Shorts under 40 min, features 41–180. LA premiere preferred. Films already public online or on VOD generally aren't screened.",pr:"Best of NFMLA Awards each spring; cash grants (over $50K given in 2024).",u:"https://filmfreeway.com/NFMLA",site:"https://www.newfilmmakersla.com",ig:"https://www.instagram.com/nfmla/",fb:"https://www.facebook.com/NFMLA/",t:["easy"],need:["Finished within the last 12 months","Not public online or on VOD","Runtime fits: shorts under 40 min, features 41–180"]},
+{id:"blood",n:"Blood & Popcorn Film Festival",r:"SF",w:"Oakland – New Parkway Theater",g:"Horror and thriller shorts",d:"Jan 28",o:2,s:"open",dl:"2026-12-24",fee:"$50",lad:"Regular Dec 24 $50 · Late Jan 13 $75.",why:"Cheap, fast Bay Area micro-fest for horror shorts with a packed, rowdy crowd.",rules:"Horror or thriller shorts, 40 min max including credits. Online entries only. You must hold all rights, including music. Reply within 3 days of acceptance.",pr:"Best Kill, Killer, Gore, Folklore, Scare, Final Girl, Best at the Fest; winners promoted on a podcast.",u:"https://filmfreeway.com/BloodandPopcornFilmFestival",t:["horror"],need:["Horror or thriller, 40 min max with credits","Full HD MP4 or MOV file","Music licenses in hand","Ready to reply within 3 days if accepted"]},
+{id:"lashorts",n:"LA Shorts International Film Festival",r:"LA",w:"Los Angeles",g:"Shorts: drama, comedy, doc, animation, horror, sci-fi",d:"Mar 4–10",o:3,s:"open",dl:"2026-12-18",fee:"$65",lad:"Extended Dec 18 $65 · Late Jan 22 $70. Shorts up to 40 min.",why:"Longest-running short film fest in LA. Qualifies winners for the Oscars, BAFTA, Canadian Screen Awards and Goyas.",rules:"Completed after Jan 1, 2026. 40 min max. Can't screen in LA County before the fest; prefers films not online. English subtitles. Can't withdraw once selected.",pr:"Best of Fest, Best Drama, International, Comedy, Animation, Documentary, Horror, Sci-Fi and more. Oscar, BAFTA, Canadian Screen Award and Goya qualifying.",u:"https://filmfreeway.com/LAShortsFest",site:"https://www.lashortsfest.com",ig:"https://instagram.com/lashortsfest",fb:"http://www.facebook.com/lashortsfest",t:["drama"],need:["Completed after Jan 1, 2026","40 min or less","No LA County screenings before March","English subtitles if needed"]},
+{id:"santamonica",n:"Santa Monica Film Festival",r:"LA",w:"Santa Monica",g:"Narrative, documentary, animation, pilots",d:"Mar 13–14",o:4,s:"open",dl:"2026-12-21",fee:"Shorts $70 · Features $110",lad:"Extended Dec 21 & Jan 11: shorts $70, features $110 · Last Chance Feb 1: shorts $90, features $130.",why:"Beachside fest with an in-person and virtual edition. Programmers include DGA members.",rules:"Shorts under 40 min. Features: no US distributor release, not online, budget under $1M. Pilots can't be made by a major streamer. Animation mostly frame-by-frame.",pr:"Awards for artistic and technical merit; cash and sponsored services when available.",u:"https://filmfreeway.com/SantaMonicaFilmFestival",t:[],need:["Shorts under 40 min","Features: no US distributor, not online, under $1M budget","All rights and clearances in hand"]},
+{id:"unnamed",n:"Unnamed Footage Festival",r:"SF",w:"San Francisco",g:"Found-footage horror",d:"Mar 16–21",o:5,s:"open",dl:"2026-12-31",fee:"Shorts $20 · Features $40",lad:"Regular Dec 31: shorts $20, features $40 · Late Feb 14: shorts $30, features $50.",why:"The only festival dedicated entirely to found-footage horror; lineups get covered by Fangoria and Dread Central.",rules:"Found footage, faux doc, POV, screenlife, ARG or hybrid. No limits on completion date or release status.",pr:"Jury: Best Feature, Short, Editing, Cast, Cinematography, Directing, SFX, Performance, Most Innovative. Audience awards.",u:"https://filmfreeway.com/UnnamedFootageFestival",t:["horror"],need:["Fits a found-footage category (faux doc, POV, screenlife, ARG)","Consent forms or proof of ownership","Screening file: DCP, Blu-ray, DVD or VHS"]},
+{id:"pasadena",n:"Pasadena International Film Festival",r:"LA",w:"Pasadena",g:"Narrative and documentary",d:"Apr 1–8",o:6,s:"open",dl:"2027-01-15",fee:"Shorts $60 · Features $75",lad:"Extended Jan 15: shorts $60, features $75 · Exceptional Extended Mar 5: shorts $70, features $85.",why:"Narrative-focused awards, ~20 categories and no premiere rule listed.",rules:"English or English subtitles. No works-in-progress. Shorts under 40 min, features over 40. DCP if selected.",pr:"~20 categories incl. Best Narrative Feature and Short; winners get a sculpture.",u:"https://filmfreeway.com/PasadenaFilmFestival",site:"https://pasadenafilmfestival.org",ig:"https://www.instagram.com/pasadenafilmfestival/",t:["drama","easy"],need:["Finished film (no works-in-progress)","English or English subtitles","Music rights cleared","DCP if selected"]},
+{id:"bhff",n:"Beverly Hills Film Festival",r:"LA",w:"Beverly Hills",g:"Narrative, documentary, animation",d:"Apr 11–18",o:7,s:"open",dl:"2027-01-05",fee:"Shorts $80 · Features $100",lad:"Extended Jan 5 (final): shorts $80, features $100, animated shorts $70.",why:"Favors first-time filmmakers; performance awards suit actor-driven dramas. Screens at the Academy, WGA Theater and TCL Chinese.",rules:"No premiere required. Works-in-progress OK. English subtitles. Shorts 40 min or less. Promo can't mention other festivals.",pr:"Golden Palm (Best Feature), Director, Male & Female Performance, Screenplay, Cinematography, Editor, Score; jury and audience awards.",u:"https://filmfreeway.com/BeverlyHillsFilmFestival",site:"https://beverlyhillsfilmfestival.com",ig:"https://www.instagram.com/beverlyhillsfilmfestival/",t:["drama"],need:["English synopsis","2 high-res stills","Full cast and credits list","Official poster","If selected: DCP + NTSC Blu-ray","If selected: mounted poster and easel"]},
+{id:"caam",n:"CAAMFest",r:"SF",w:"San Francisco – Japantown",g:"Asian American stories, all genres",d:"May 13–16",o:8,s:"open",dl:"2026-12-18",fee:"$40",lad:"Normal Dec 18 $40 (rules page also says Dec 14 — submit ASAP).",why:"The nation's leading showcase for Asian American film.",rules:"Must be about the Asian American experience. Features 41+ min, shorts 40 or under. Works-in-progress OK if done by Feb 1, 2027. Bay Area premiere preferred for features.",pr:"Narrative Feature, Documentary Feature, Loni Ding Award, Student Film Award, Audience Award.",u:"https://filmfreeway.com/CAAMFest",site:"https://caamedia.org",ig:"https://www.instagram.com/caamedia/",fb:"https://www.facebook.com/CAAMFest",t:[],need:["About the Asian American experience","Finished by Feb 1, 2027","English subtitles for non-English dialogue","Bay Area premiere (features, preferred)"]},
+{id:"abff",n:"American Black Film Festival (ABFF)",r:"LA",w:"Los Angeles",g:"Black cinema: narrative, doc, episodic",d:"May 20–23",o:9,s:"open",dl:"2027-01-24",fee:"$75",lad:"Final Jan 24 $75, shorts and features.",why:"One of the biggest showcases for filmmakers of African descent, now in LA. Home of the HBO Short Film Award.",rules:"Most sections need a director or writer of African descent. Completed on/after Jan 1, 2026. LA premiere; no US release or online distribution before May 23, 2027. Submitter 18+.",pr:"HBO Short Film Award (Oscar-qualifying), Grand Jury Prizes, Directing and Performance awards.",u:"https://filmfreeway.com/festivals/44724",site:"https://www.abff.com",ig:"https://instagram.com/AmericanBlackFilmFestival",fb:"https://www.facebook.com/pages/American-Black-Film-Festival/47321635722",t:[],need:["Director or writer of African descent (most sections)","Completed on/after Jan 1, 2026","LA premiere; nothing released online","English subtitles if needed","DCP if selected"]},
+{id:"filminvasion",n:"Film Invasion L.A.",r:"LA",w:"Sherman Oaks area",g:"All genres",d:"May 20–23",o:10,s:"open",dl:"2027-01-15",fee:"Shorts $35 · Features $45",lad:"Jan 15 · Feb 15 · Mar 15 (final). Shorts $35→$45, features $45→$55.",why:"Indie-only, cheap and well reviewed; online films are fine and every film gets a Q&A.",rules:"Features 40+ min, shorts under 40. Films already online are fine. DCP if selected.",pr:"Best Feature $1,000, Best Live Action Short $500, Grand Jury drama and genre awards, craft and audience awards.",u:"https://filmfreeway.com/filminvasionla",site:"https://filminvasionla.com",ig:"https://www.instagram.com/filminvasionla/",t:["drama","easy"],need:["Runtime category correct (features 40+ / shorts under 40)","Copyrighted material cleared","DCP if selected"]},
+{id:"laliff",n:"LALIFF (LA Latino International Film Festival)",r:"LA",w:"Hollywood",g:"Latino cinema: narrative, animation, series",d:"Jun 2–6",o:11,s:"open",dl:"2027-01-15",fee:"Shorts $45 · Features $55",lad:"Regular Jan 15: shorts $45, features $55 · Late Feb 7: shorts $55, features $65.",why:"The premier Latino film showcase in the US.",rules:"World premiere on/after Jan 1, 2026; at least LA premiere; no US distribution. Features over 50 min, shorts under 30. Vimeo links only. English subtitles.",pr:"Best Live Action Short and Best Animated Short (both Oscar-qualifying), Best Series, Best Feature.",u:"https://filmfreeway.com/LALIFF",ig:"https://www.instagram.com/laliff_/",t:[],need:["World premiere on/after Jan 1, 2026","At least LA premiere; no US distribution","Vimeo screener link","English subtitles","DCP + digital file if selected"]},
+{id:"docfest",n:"SF DocFest",r:"SF",w:"San Francisco – Roxie Theater",g:"Documentary",d:"Jun 3–13",o:12,s:"open",dl:"2027-04-04",fee:"Short docs $55 · Features $65",lad:"Standard Apr 4 · Extended Apr 24. Bay Area filmmakers ~$10 less.",why:"Filmmaker-first home for indie docs since 2001, run by SF IndieFest.",rules:"Documentaries no more than 18 months old. No premiere requirement. Bay Area categories need a cover letter.",pr:"Audience Awards and Jury Prizes.",u:"https://filmmakers.festhome.com/festival/1093",site:"https://sfindie.com",ig:"https://www.instagram.com/sfindiefest/",fb:"https://www.facebook.com/sfindiefest/",t:[],need:["Documentary under 18 months old","Bay Area cover letter (Bay Area categories)"]},
+{id:"dwf",n:"Dances With Films: LA",r:"LA",w:"Hollywood – TCL Chinese",g:"Indie narrative and doc, midnight, pilots",d:"Jun 10–20",o:13,s:"open",dl:"2027-01-08",fee:"Shorts $55 · Features $70",lad:"Early Jan 8 · Standard Feb 12 · Late Mar 19 · Extended Apr 2. Shorts $55→$90, features $70→$110.",why:"LA's largest indie-only fest — films made without stars or studio money.",rules:"Completed after Jan 1, 2025. No known talent or studio money. No distribution deal. Generative AI banned. Director or producer must attend the Q&A.",pr:"Industry Choice Award (exec meetings), Best of Fest, Audience Choice; some shorts qualify for the Oscars.",u:"https://filmfreeway.com/DancesWithFilms",site:"https://danceswithfilms.com",ig:"https://instagram.com/danceswithfilms",fb:"https://facebook.com/danceswithfilms",t:["drama"],need:["Completed after Jan 1, 2025","No name talent or studio money","No distribution deal","No generative AI","Director or producer can attend Q&A","DCP if selected"]},
+{id:"qwocff",n:"Queer Women of Color Film Festival",r:"SF",w:"San Francisco – Presidio Theatre",g:"LBTQIA+ BIPOC stories",d:"Jun 11–13",o:14,s:"open",dl:"2026-12-31",fee:"FREE",lad:"Free through Dec 31 · $50 late window in January.",why:"Free to submit and free to attend; the festival covers audio description.",rules:"LBTQIA+ BIPOC filmmakers. Completed 2025–2027. Any length. Burned-in English captions required.",pr:"Non-competitive.",u:"https://qwocmap.org/submit-films/",site:"https://qwocmap.org",ig:"https://www.instagram.com/qwocmap/",fb:"https://www.facebook.com/QWOCMAP/",t:["easy"],need:["LBTQIA+ BIPOC filmmaker","Completed 2025–2027","Burned-in English open captions (no .SRT)","Audio description (ask the festival)","ProRes 422 HQ file by Feb 24 if selected"]},
+{id:"frameline",n:"Frameline51 (SF LGBTQ+ Film Festival)",r:"SF",w:"SF, Berkeley & Oakland",g:"LGBTQ+ stories, all genres",d:"Jun 16–26",o:15,s:"open",dl:"2027-01-22",fee:"$50 (students $25)",lad:"Regular Jan 22 $50 · Late Feb 12 $75 · Extended Mar 1 $100.",why:"The longest-running, largest LGBTQ+ film festival in the world.",rules:"LGBTQ+ subject. Premiered under 12 months before. Nothing on VOD, web or TV. Features can't have shown in the Bay Area. No AI-generated work.",pr:"Juried Outstanding Doc Feature, Narrative Short, Doc Short, First Narrative Feature; Audience Awards; BAFTA-qualifying.",u:"https://filmfreeway.com/Frameline",site:"https://www.frameline.org",ig:"https://www.instagram.com/framelinefest/",fb:"https://www.facebook.com/frameline",t:[],need:["LGBTQ+ subject","Premiered less than 12 months before June","Not on VOD, web or TV","English subtitles","No AI-generated work"]},
+{id:"sfbff",n:"San Francisco Black Film Festival",r:"SF",w:"San Francisco",g:"Black cinema: drama, comedy, doc, animation",d:"Jun 17–20",o:16,s:"open",dl:"2027-01-09",fee:"Shorts $40 · Features $55",lad:"Regular Jan 9: shorts $40, features $55.",why:"Celebrating Black cinema since 1998.",rules:"Story centers African American cinema or the diaspora. Films must be positive and not degrading.",pr:"Laurel and swag bag per genre winner; some cash depending on sponsors.",u:"https://filmfreeway.com/sfbff",ig:"https://www.instagram.com/sfblackfilmfestival/",t:[],need:["Story centers African American cinema or diaspora","Filmmaker bio and headshot","Synopsis of 3 sentences or less","Poster or hero image","Social media handles"]},
+{id:"shock",n:"Shock-A-Go-Go LA",r:"LA",w:"Long Beach – Art Theater",g:"Horror, cult and exploitation",d:"Jun 19–20",o:17,s:"open",dl:"2026-12-31",fee:"Shorts $25 · Features $40",lad:"Earlybird Dec 31 · Feb 27 · Apr 29 · Jun 18. Shorts $25→$60, features $40→$70.",why:"Indie horror plus cult classics; welcomes all levels, with women- and BIPOC-directed awards.",rules:"Any length. No AI-made films or AI posters. Won't screen hateful content.",pr:"Best Film, Best Women Directed, Best BIPOC Directed, craft and acting awards, Best Scream.",u:"https://filmfreeway.com/Shock-A-Go-GoFilmFestival",t:["horror","easy"],need:["No AI-made film or AI poster","Music rights cleared"]},
+{id:"sfjff",n:"San Francisco Jewish Film Festival",r:"SF",w:"SF Bay Area",g:"Jewish-themed: narrative, doc, experimental",d:"Jul 15 – Aug 1",o:18,s:"open",dl:"2027-01-31",fee:"Shorts $35 · Features $50",lad:"Regular Jan 31: shorts $35, features $50 · Extended Feb 28: shorts $50, features $65.",why:"One of the world's oldest Jewish film fests; all genres and lengths.",rules:"Completed within 15 months. Shorts 40 min or under, no premiere needed. Features shown in the Bay Area can't compete. AI allowed but must be disclosed.",pr:"Audience Awards, Best Documentary Short (Oscar-qualifying), Best Short Narrative, First Feature Award.",u:"https://filmfreeway.com/SanFranciscoJewishFilmFestival",site:"https://jfi.org",ig:"https://www.instagram.com/sfjewishfilm",fb:"https://www.facebook.com/sfjewishfilm",t:[],need:["Jewish-themed","Completed within 15 months of July","English captions on the screener","Any AI use disclosed","Rough cut finished by May 1"]},
+{id:"hollyshorts",n:"HollyShorts Film Festival",r:"LA",w:"Hollywood – TCL Chinese",g:"Shorts: live action, animation, doc, horror",d:"Aug 12–22",o:19,s:"open",dl:"2027-01-29",fee:"$55",lad:"Early Bird Jan 29 $55 · Apr 2 $65 · May 7 $75 · Jun 1 $85.",why:"Oscar- and BAFTA-qualifying shorts fest packed with reps and execs.",rules:"Must be an LA premiere. 40 min max for most categories. Oscar-nominated films can't compete. DCP.",pr:"Grand Prize Panavision package (~$60K), Made in LA $1,000 cash, 25+ categories, distribution offers; Oscar-qualifying winners.",u:"https://filmfreeway.com/HollyShortsFilmFestival",site:"https://www.hollyshorts.com",ig:"https://www.instagram.com/hollyshorts/",fb:"https://www.facebook.com/Hollyshorts/",t:["drama"],need:["LA premiere","40 min or less","DCP"]},
+{id:"etheria",n:"Etheria Film Festival",r:"LA",w:"LA screening + Shudder",g:"Women-directed horror, sci-fi, fantasy",d:"Late summer (expected)",o:20,s:"soon",dl:null,dlt:"~Jan–Jul (expected)",fee:"TBA",lad:"2027 call not posted. Last window ran Jan 1–Jul 1.",why:"The top showcase for women-directed genre shorts; the lineup streams on Shudder.",rules:"Directed by a woman. Shorts 1–20 min only.",pr:"Jury Award, Audience Award, a month on Shudder.",u:"https://filmfreeway.com/EtheriaFilmNight",site:"https://www.etheriafilmnight.com",t:["horror"],need:["Directed by a woman","Short, 1–20 min","Genre film (horror, sci-fi, fantasy, thriller)"]},
+{id:"noho",n:"North Hollywood CineFest",r:"LA",w:"Glendale – LOOK Dine-In",g:"Comedy, drama, thriller, sci-fi, doc",d:"Aug 26–29",o:21,s:"open",dl:"2027-01-12",fee:"Shorts $45–55 · Features $50",lad:"Winter Jan 12 · Mar 23 · May 11 · Jun 8 · Final Jul 6. Shorts $45→$75, features $50→$70.",why:"Valley fest with low fees, a long runway and a Best Drama Short award.",rules:"No films made entirely with AI. English subtitles. Shorts under 30 min, features over 60. DCP at your cost.",pr:"Grand Jury Prize (short and feature), Best Drama/Comedy/Thriller/Doc Short, directing and acting.",u:"https://filmfreeway.com/NorthHollywoodCineFest",t:["drama","easy"],need:["Not made entirely with AI","English subtitles if needed","Students: school logo in credits","DCP (at your cost)"]},
+{id:"salute",n:"Salute Your Shorts",r:"LA",w:"Hollywood – Assistance League Theatre",g:"Shorts: drama, comedy, genre, doc, animation",d:"Aug 27–29",o:22,s:"open",dl:"2027-01-06",fee:"$45–70 (by length)",lad:"Jan 6 & Jan 28 ($45/$60/$70) · Feb 22 & Mar 18 ($60/$75/$85) · Apr 12 & May 5.",why:"Filmmaker-friendly 'summer camp' fest; top prize is an Oscar-qualifying run.",rules:"Completed on/after Jan 1, 2024. No premiere required. English subtitles.",pr:"Oscar-qualifying theatrical run, $40K+ in prizes (2026), Dramatic, Comedy, Genre, Doc, Animated, Super Short, Local.",u:"https://filmfreeway.com/SaluteYourShortsFest",t:["drama"],need:["Completed on/after Jan 1, 2024","English subtitles if needed","Cover letter: genre (over 15 min) or school (students)"]},
+{id:"oakland",n:"Oakland International Film Festival",r:"SF",w:"Oakland – Grand Lake Theatre",g:"Social-justice and community stories",d:"Sep 8–18",o:23,s:"open",dl:"2027-03-05",fee:"$40",lad:"Earlybird Mar 5 $40 · Apr 9 $45 · May 21 $65 · Final Jul 9 $85.",why:"Community- and justice-focused indie fest with a 'Made in Your Town' category.",rules:"Features 60+ min, shorts under 60. 'Made in Oakland' films 51%+ shot in Oakland.",pr:"Audience Awards (features), Best Short Narrative and Doc, Best Town.",u:"https://filmfreeway.com/OaklandInternationalFilmFestival",site:"https://oiff.org",ig:"https://www.instagram.com/oaklandfilmfestival/",fb:"https://www.facebook.com/oiff.org",t:[],need:["Made in Oakland: 51%+ shot in Oakland (if entering)","Projection format and shipping covered if accepted"]},
+{id:"burbank",n:"Burbank International Film Festival",r:"LA",w:"Burbank – AMC Burbank 16",g:"All genres",d:"Sep 19–25",o:24,s:"open",dl:"2027-03-07",fee:"$45",lad:"Earlybird Mar 7 $45 · Apr 25 $65 · May 30 $85 · Jun 27 $95.",why:"Top 1% on FilmFreeway, red carpets in the studio district, and a Burbank Native award.",rules:"Completed 2025 or later. Not already streaming or distributed in the US. English subtitles. DCP.",pr:"BIFF trophy per category; Tim Burton 'Burbank Native' Visionary Award for Burbank residents.",u:"https://filmfreeway.com/BurbankInternationalFilmFestival",site:"https://burbankfilmfest.org",ig:"https://www.instagram.com/burbankfilmfest/",fb:"https://www.facebook.com/BurbankFilmFestival/",t:[],need:["Completed 2025 or later","Not streaming or distributed in the US","English subtitles","Poster, trailer and 3+ stills","Logline, synopsis and director bio","Premiere level stated","DCP"]},
+{id:"lady",n:"Lady Filmmakers Festival",r:"LA",w:"Beverly Hills – Fine Arts Theatre",g:"Women in key roles, all genres",d:"Sep 23–28",o:25,s:"open",dl:"2027-01-15",fee:"Shorts $70–89 · Features $95–110",lad:"Winter Jan 15 → Regular Mar 13 → Spring Apr 17 → Summer May 22 → Final Jul 23. Price rises with runtime.",why:"A 2024 winner went on to win the live-action short Oscar.",rules:"At least one woman as writer, director, producer, DP, production designer or editor. Screeners on FilmFreeway only. No fee waivers.",pr:"Best of the Festival, Best Short, many category and acting awards; screenplay table reads.",u:"https://filmfreeway.com/LadyFilmmakersFestival",site:"https://www.ladyfilmmakers.com",ig:"https://www.instagram.com/ladyfilmmakers/",fb:"https://www.facebook.com/LadyFilmmakers/",t:[],need:["A woman in a key role (writer, director, producer, DP, designer or editor)","Screener uploaded to FilmFreeway","DCP if selected"]},
+{id:"laapff",n:"LA Asian Pacific Film Festival",r:"LA",w:"Los Angeles",g:"Asian American & Pacific Islander cinema",d:"Sep 23–30",o:26,s:"soon",dl:"2027-02-08",fee:"Shorts $25 · Features $35",lad:"Opens Jan 18 · Shorts Feb 8 / Mar 15 / Apr 12 · Features Feb 15 / Mar 22 / Apr 19 · Extended Apr 26.",why:"SoCal's largest festival for API filmmakers since 1983, and very affordable.",rules:"Made by and/or about AANHPI people. Completed on/after Nov 1, 2025. Features 41+, shorts 40 or under.",pr:"Best Narrative and Doc Feature, Emerging Filmmaker Award; Golden Reel shorts awards (Oscar-qualifying).",u:"https://filmfreeway.com/festivals/7865",site:"https://vcmedia.org",ig:"http://www.instagram.com/vcmediaorg/",fb:"http://www.facebook.com/vcmediaorg",t:[],need:["By and/or about AANHPI people","Completed on/after Nov 1, 2025","Hardcoded English subtitles if invited","DCP"]},
+{id:"hhorror",n:"Hollywood Horrorfest",r:"LA",w:"Hollywood",g:"Horror, grindhouse, exploitation",d:"Sep 24–26",o:27,s:"open",dl:"2026-12-31",fee:"Shorts $25.50 · Features $40.50",lad:"Earlybird Dec 31 · Apr 30 · Jul 19 · Sep 6. Shorts up to $75.50, features up to $95.50.",why:"Horror and grindhouse weekend in Hollywood with possible distribution for winners.",rules:"English subtitles. No AI-generated work. No real violence or animal cruelty. Can't withdraw once selected.",pr:"Best of the Fest, Feature, Short, Horror Comedy, craft awards; possible distribution deal.",u:"https://filmfreeway.com/HollywoodHorrorfest",t:["horror"],need:["Horror, grindhouse or exploitation","English subtitles","No AI-generated work","No real violence or animal cruelty"]},
+{id:"nightfrights",n:"Night Frights LA",r:"LA",w:"Gardena Cinema",g:"Horror",d:"Oct 1–5",o:28,s:"open",dl:"2027-01-01",fee:"Shorts $25 · Features $35",lad:"Earlybird Jan 1 · Regular Apr 10 · Late Aug 1. Shorts $25→$40, features $35→$60.",why:"Five-day Halloween-season horror fest that wants premieres.",rules:"Completed on/after Jan 1, 2025. Features 50+ min and unscreened; shorts 5–25 min. English subtitles. DCP.",pr:"Grand Jury Prize, Best Horror Feature and Short, craft awards, Audience Choice.",u:"https://filmfreeway.com/NightFrightsLA",t:["horror"],need:["Completed on/after Jan 1, 2025","Shorts 5–25 min; features 50+ min and unscreened","English subtitles","DCP"]},
+{id:"mvff",n:"Mill Valley Film Festival",r:"SF",w:"Marin / Bay Area",g:"Indie and world cinema",d:"Early Oct (expected)",o:29,s:"soon",dl:null,dlt:"~Apr (expected)",fee:"TBA",lad:"2027 call not posted. Last cycle opened Mar 6; early Apr 20, final May 11, late Jun 1.",why:"California's oldest fall festival — awards-season premieres on the West Coast.",rules:"2027 rules not posted yet.",pr:"Non-competitive; Audience Favorite Awards.",u:"https://filmfreeway.com/MillValleyFilmFestival",site:"https://www.mvff.com",ig:"https://www.instagram.com/millvalleyfilmfest/",fb:"https://www.facebook.com/MillValleyFilmFestival/",t:["drama"],need:["Check 2027 rules when posted (around March)"]},
+{id:"screamfest",n:"Screamfest",r:"LA",w:"Hollywood – TCL Chinese 6",g:"Horror",d:"Oct 5–14",o:30,s:"open",dl:"2027-04-15",fee:"Shorts $37 · Features $52",lad:"Earlybird Apr 15 · Jul 10 · Jul 30 · Aug 19. Shorts $37→$67, features $52→$82.",why:"The largest and longest-running horror fest in the US — Paranormal Activity premiered here.",rules:"Completed after Jan 1, 2026. Shorts LA premiere; features no SoCal screenings. No US release. No AI. DCP only.",pr:"Best Feature, Short, Animated Short, Student Short, acting awards.",u:"https://filmfreeway.com/ScreamfestHorrorFilmFestival",site:"https://screamfestla.com",t:["horror"],need:["Completed after Jan 1, 2026","Shorts: LA premiere · Features: no SoCal screenings","No US theatrical, TV or online release","No AI-generated footage","English subtitles","DCP","Trailer (features, if accepted)"]},
+{id:"horrorhaus",n:"HorrorHaus Film Festival",r:"LA",w:"LA area (Santa Clarita)",g:"Horror, incl. horror comedy",d:"Oct 22–24",o:31,s:"open",dl:"2027-01-15",fee:"Shorts ~$25 · Features ~$30",lad:"Monthly deadlines Jan 15 → final Sep 1. Shorts $20→$55, features $25→$65.",why:"Top 100 best reviewed, monthly deadlines and ~30 awards.",rules:"Works-in-progress OK if noted. English subtitles. Secure online screeners only.",pr:"~30 awards incl. Best Jump Scare, Makeup FX, Practical FX, Audience Favorite.",u:"https://filmfreeway.com/HorrorHausFilmFestival",t:["horror","easy"],need:["Correct category chosen","English subtitles","Secure online screener","Students: proof of enrollment"]},
+{id:"spooky",n:"Spooky Film Festival",r:"SF",w:"Martinez – Contra Costa Cinemas",g:"Horror, thriller, dark comedy",d:"Late Oct (expected)",o:32,s:"soon",dl:null,dlt:"~Oct (expected)",fee:"$10–20",lad:"2027 call not posted. Last year: one deadline in October; $10 students, $15 Bay Area, $20 outside.",why:"Cheapest fest here; built to spotlight Bay Area filmmakers.",rules:"15 min max. No premiere required. One film per director.",pr:"Judged awards for Bay Area filmmakers; Audience Choice open to all.",u:"https://filmfreeway.com/festivals/42555",t:["horror","easy"],need:["15 min or less","One film per director","English subtitles","DCP preferred"]},
+{id:"soff",n:"Sherman Oaks Film Festival",r:"LA",w:"Glendale – LOOK Dine-In",g:"All genres",d:"Dec 4–7",o:33,s:"open",dl:"2027-05-15",fee:"Shorts $30 · Features $40",lad:"Early May 15 · Jun 15 · Jul 15 · Final Aug 15. Shorts $30→$45, features $40→$55.",why:"Top 100 best reviewed; cash prizes and a 10-minute Q&A for every film.",rules:"Features over 40 min, shorts 40 or less. DCP required.",pr:"Best Feature $1,000, Best Live Action Short $500, Grand Jury drama and genre awards, craft and audience awards.",u:"https://filmfreeway.com/shermanoaksfilmfest",site:"https://shermanoaksfilmfestival.com",t:["drama","easy"],need:["DCP","Copyrighted material cleared","Dialog mixed around -20 to -18 LUFS"]},
+{id:"ahith",n:"Another Hole in the Head",r:"SF",w:"San Francisco – Balboa Theatre",g:"Horror, sci-fi, fantasy",d:"December (expected)",o:34,s:"soon",dl:null,dlt:"~May (expected)",fee:"TBA",lad:"2027 call not posted. Last cycle: earlybird May 4, regular Oct 5, late Oct 31. Shorts $50–70, features $60–80.",why:"Month-long genre fest that screened ~250 films in 2025.",rules:"Genre films. Short up to 19:59, featurette 20–59:59, feature 60+.",pr:"Audience-voted genre awards, staff favorites, Best Trailer.",u:"https://filmfreeway.com/SanFranciscoAnotherHoleintheHead",site:"https://sfindie.com",ig:"https://www.instagram.com/anotherholeinthehead/",t:["horror","easy"],need:["Genre film","filmmakers@ahith.com added to contacts","Answer festival emails quickly"]}
+];
+const E=[
+["Open Screen LA","Monthly open-mic screening","First Tuesday monthly","Silver Lake – Lyric Hyperion","~$7–9","Sign up at the door and your short plays on a big screen, with an afterparty.","https://www.eventbrite.com/e/open-screen-los-angeles-tickets-881673648617"],
+["Silver Lake Shorts","Monthly screening series","Monthly, usually Fridays","Silver Lake – El Cid","Free","Free series for LA-made shorts, animation and comedy; also gives grants.","https://www.eventeny.com/event-list/silver-lake-shorts-3538"],
+["HollyShorts Monthly Screenings","Monthly screening series","8–10 a year","Glendale – LOOK Cinemas","Submission fee","Year-round screenings run by HollyShorts.","https://filmfreeway.com/HollyShortsMonthlyScreenings"],
+["Film Girlz Brunch","Monthly meetup","Monthly","Rotating LA spots","~$5 suggested","Meetups, workshops and a year-end showcase for women and nonbinary filmmakers.","https://filmfreeway.com/FilmGirlzFilmFest"],
+["Writers & Filmmakers Mixer","Monthly mixer","Monthly","Studio City / Farmers Market","Free RSVP","Laid-back mixer for filmmakers, writers, actors and crew.","https://www.meetup.com/scriptcamp/"],
+["FilmStack LA","Monthly meetup","Monthly","Highland Park","Free RSVP","Monthly hang for film and TV people looking for collaborators.","https://luma.com/1u28e9d9"],
+["LA AI Filmmakers","Monthly meetup","First Thursday monthly","Near USC – Urban TXT","Free RSVP","Demos and networking for filmmakers using AI tools.","https://www.meetup.com/la-ai-filmmakers/"],
+["ISAG Industry Mixer","Bi-weekly mixer","Every two weeks","LA, venue varies","Free RSVP","Independent Screen Arts Guild mixer for indie creatives.","https://www.meetup.com/independent-screen-arts-guild"],
+["Film Fatales LA mixers","Periodic mixers","Several a year","LA, venue varies","Usually free","Networking for women, trans and nonbinary directors.","https://filmfatales.org/?p=31630"],
+["Directors Close-Up","Panel series","Feb–Mar (expected)","Directors Guild of America","Ticketed","Talks with the directors behind Spirit Award-nominated films.","https://www.filmindependent.org"],
+["Storytelling360: State of the Story","Screenwriting conference","Spring (expected)","Harmony Gold theater","Ticketed","One-day conference with Oscar winners, agents and showrunners.","https://scriptmag.com/storytelling360-state-of-the-story-conference-los-angeles"],
+["Produced By Conference","Producing conference","Late May (expected)","Universal Studios Lot","Ticketed","The Producers Guild's day on financing, pitching and selling.","https://www.producedbyconference.com"],
+["Cine Gear Expo LA","Gear expo","Jun 4–5 (listed; confirm)","Universal Studios Lot","Expo pass","Hands-on with the newest cameras, lenses and lighting on a real backlot.","https://www.cinegearexpo.com/la-expo/"],
+["Hollywood Pitch Festival","Pitch event","Summer (expected)","Los Angeles","~$695","One-on-one pitches with ~200 companies, managers and agents.","https://fadeinonline.com/hollywood-pitch-festival"],
+["Film Independent Forum","Indie conference","Late Sept (expected)","Directors Guild of America","~$189 ($149 members)","Panels, one-on-one meetings and receptions for indie filmmakers.","https://www.filmindependent.org/programs/forum/schedule/"],
+["NYU LA PitchFest","Pitch competition","Oct (expected)","Los Angeles","Application fee","Finalists pitch to agents, managers and execs in person.","https://filmfreeway.com/NYULAPitchFest"],
+["American Film Market","Film market","November (expected)","Century City – Fairmont","Badges vary","Where indie films get financed and sold; side mixers all week.","https://americanfilmmarket.com/"],
+["Infinity Festival","Film + tech conference","Fall (expected)","Los Angeles","Ticketed","Virtual production, AI, VFX and animation panels and screenings.","https://infinityfestival.com/hollywood/"]
+];
+const KIT=[["Film files",["Private screener link (password, downloads off)","ProRes 422 HQ master","DCP for theatrical screenings","English subtitles (.srt) and captions","Stereo mix and M&E track"]],["Marketing",["Poster, 27x40 and 4x5, with room for laurels","10–15 graded stills","10+ behind-the-scenes photos","Trailer (60–90 sec) and teaser (15–30 sec)","3–5 vertical scene clips"]],["Press kit",["Logline and short and long synopses","Director bio, headshot and statement","Cast and key crew bios","Credits and tech specs (runtime, ratio, sound, language, year)"]],["Business",["Music licenses and releases in one folder","Chain-of-title documents","Contact list of programmers and press"]]];
+const AFTER=["Confirm your slot and screening date","Deliver the screening file by their deadline","Send press kit, stills and trailer","Sort travel and passes for cast and crew","Post the selection with the laurel","List programmers, jurors and filmmakers to meet","Prepare a short Q&A answer on why you made it","Follow up with new contacts within 48 hours","Thank the programmer by name"];
+const FIELDS=[["sub","Submitted on","date"],["notify","Decision expected","date"],["num","Submission / tracking #","text"],["cat","Category entered","text"],["paid","Fee paid ($)","number"],["contact","Contact (programmer, email)","text"]];
+const TIERS=["","Reach","Core","Safety"];
+const COMMON=["Final cut exported","Private screener link with password","FilmFreeway project complete (logline, synopsis, credits)","Poster","Production stills","Director bio and headshot","Fee paid before the deadline"];
+const ST=[["Not started","#e7e2e3","#3b3133"],["Planning","#ffe680","#4a3b00"],["Applied","#bcd7ff","#0b2f66"],["Pending","#ffcf99","#5a2c00"],["Approved","#a8e6b8","#0b4a20"],["Waitlisted","#dcc7ff","#3b1a6b"],["Declined","#ffb3bd","#6b0b1a"]];
+const LISTS={horror:["Horror","#0a0a0a","Ten fests built for scares, found footage and genre."],drama:["Drama","#2e2e2e","Strong drama awards and narrative-first programming."],easy:["Easiest to get into","#b23a26","No premiere rules, big lineups or low fees."]};
+
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const pd=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const days=s=>s?Math.round((pd(s)-today())/864e5):null;
+const fmt=s=>pd(s).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
+const stOf=n=>ST.find(x=>x[0]===n)||ST[0];
+const pill=n=>{const c=stOf(n);return `<span class="pill" style="background:${c[1]};color:${c[2]}">${esc(c[0])}</span>`};
+const byId=Object.fromEntries(F.map(f=>[f.id,f]));
+
+let S={};
+const KEY="festrun27";
+try{S=JSON.parse(localStorage.getItem(KEY)||"{}")||{};if(typeof S!=="object"||Array.isArray(S))S={}}catch(e){S={}}
+const blank=()=>({saved:false,status:"Not started",checks:{},notes:"",fields:{},tier:""});
+const okKey=k=>!!byId[k]||k==="prepkit"||k==="settings";
+{const raw=S;S={};Object.keys(raw).forEach(k=>{if(okKey(k)){const c=clean(k,raw[k]);if(c)S[k]=c}})}
+const it=id=>{const x=S[id]||(S[id]=blank());x.checks=x.checks||{};x.fields=x.fields||{};if(x.tier==null)x.tier="";return x};
+const kitS=()=>{const k=S.prepkit||(S.prepkit={checks:{}});k.checks=k.checks||{};return k};
+const me=()=>S.settings||(S.settings={budget:""});
+let db=null,uid=null;
+const timers={},pending={};
+function persist(id){
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(db&&uid){clearTimeout(timers[id]);const v=(pending[id]||0)+1;pending[id]=v;timers[id]=setTimeout(()=>{db.doc("data/users/"+uid+"/"+id).set(S[id]).catch(()=>{}).finally(()=>{if(pending[id]===v)pending[id]=0})},400)}
+}
+
+function dlText(f){
+  if(!f.dl)return f.dlt||"TBA";
+  const n=days(f.dl);
+  return fmt(f.dl)+(n<0?" (passed)":n===0?" (today)":` (${n} days)`);
+}
+
+function renderHome(){
+  $("#sOpen").textContent=F.filter(f=>f.s==="open"||f.s==="rolling").length;
+  const up=F.filter(f=>f.dl&&days(f.dl)>=0).sort((a,b)=>pd(a.dl)-pd(b.dl));
+  $("#sWeek").textContent=up.filter(f=>days(f.dl)<=30).length;
+  $("#nextDl").innerHTML=up.slice(0,7).map(f=>{const n=days(f.dl);const w=Math.max(6,100-n*100/45);return `<div class="dl"><a href="#festivals" data-open="${f.id}">${esc(f.n)}</a><span class="d">${n===0?"Today":n+" days"}</span><span class="bar"><i style="width:${w}%"></i></span><small>${esc(fmt(f.dl))} · ${esc(f.fee)}</small></div>`}).join("");
+  $("#lists").innerHTML=Object.entries(LISTS).map(([k,[name,bg,blurb]])=>`<article style="background:${bg}"><h3>${esc(name)}</h3><p>${esc(blurb)}</p><ul>${F.filter(f=>f.t.includes(k)).map(f=>`<li><button data-open="${f.id}">${esc(f.n)}</button> <span style="opacity:.8;font-size:13px">· ${esc(f.d)}</span></li>`).join("")}</ul></article>`).join("");
+}
+
+function card(f){
+  const x=it(f.id);
+  const links=[["Submit",f.u,"sub"],["Website",f.site],["Instagram",f.ig],["Facebook",f.fb]].filter(l=>l[1]).map(l=>`<a class="${l[2]||""}" href="${esc(l[1])}" target="_blank" rel="noopener">${l[0]}</a>`).join("");
+  const tags=f.t.map(k=>`<span class="pill" style="background:var(--chip)">${esc(LISTS[k][0])}</span>`).join("");
+  const open=f.s==="open"?["Open","#a8e6b8","#0b4a20"]:f.s==="soon"?["Opening soon","#bcd7ff","#0b2f66"]:["Monthly","#c9f0ec","#0b4a45"];
+  return `<article class="fc${x.saved?" on":""}" id="f-${f.id}">
+<header><h3>${esc(f.n)}</h3><button class="star" data-star="${f.id}" aria-pressed="${x.saved}" aria-label="Save ${esc(f.n)}">${x.saved?"★":"☆"}</button></header>
+<div class="meta">${esc(f.w)} · ${esc(f.g)}</div>
+<div class="row"><span class="pill" style="background:${open[1]};color:${open[2]}">${open[0]}</span>${tags}${x.saved?pill(x.status):""}</div>
+<div class="key"><div>Festival<strong>${esc(f.d)}</strong></div><div>Next deadline<strong>${esc(dlText(f))}</strong></div><div style="grid-column:1/-1">Fee at next deadline<strong>${esc(f.fee)}</strong></div></div>
+<p style="margin:0;font-size:15px">${esc(f.why)}</p>
+<details><summary>Rules, prizes and all deadlines</summary><dl><dt>Deadlines and fees</dt><dd>${esc(f.lad)}</dd><dt>Rules and restrictions</dt><dd>${esc(f.rules)}</dd><dt>Prizes and awards</dt><dd>${esc(f.pr)}</dd></dl></details>
+<div class="links">${links}</div>
+</article>`;
+}
+
+function renderGrid(){
+  const q=$("#q").value.trim().toLowerCase(),rg=$("#fRegion").value,ls=$("#fList").value,op=$("#fOpen").value,so=$("#fSort").value;
+  let list=F.filter(f=>(!rg||f.r===rg)&&(!ls||f.t.includes(ls))&&(!op||f.s===op||(op==="open"&&f.s==="rolling"))&&(!q||(f.n+" "+f.g+" "+f.w).toLowerCase().includes(q)));
+  if(so==="dl")list=[...list].sort((a,b)=>(a.dl?pd(a.dl):9e15)-(b.dl?pd(b.dl):9e15));
+  $("#grid").innerHTML=list.length?list.map(card).join(""):`<div class="empty">No festivals match. Try clearing a filter.</div>`;
+}
+
+function renderSaved(){
+  const list=F.filter(f=>it(f.id).saved);
+  $("#nSaved").textContent=list.length;
+  if(!list.length){$("#saved").innerHTML=`<div class="empty"><h3 style="font-size:28px">Nothing saved yet</h3><p>Tap the ☆ on any festival to start your list.</p><a class="btn" style="background:var(--red);color:var(--blk)" href="#festivals">Browse festivals</a></div>`;return}
+  $("#saved").innerHTML=list.map(f=>{
+    const x=it(f.id),items=[...COMMON.map((t,i)=>["c"+i,t]),...f.need.map((t,i)=>["n"+i,t])],aft=AFTER.map((t,i)=>["a"+i,t]);
+    const done=items.filter(([k])=>x.checks[k]).length,pc=Math.round(done*100/items.length);
+    const box=([k,t])=>`<label class="${x.checks[k]?"done":""}"><input type="checkbox" data-ck="${f.id}" data-k="${k}" ${x.checks[k]?"checked":""}><span>${esc(t)}</span></label>`;
+    return `<article class="sc"><div>
+<h3>${esc(f.n)}</h3><div class="meta" style="margin-top:4px">${esc(f.d)} · ${esc(f.w)}</div>
+<div class="key" style="margin-top:10px"><div>Next deadline<strong>${esc(dlText(f))}</strong></div><div>Fee<strong>${esc(f.fee)}</strong></div></div>
+<div class="prog"><i style="width:${pc}%"></i></div><div class="meta">${done} of ${items.length} ready · ${pc}%</div>
+<div class="stBtns">${ST.map(([n,bg,fg])=>`<button style="background:${bg};color:${fg}" data-st="${f.id}" data-v="${esc(n)}" aria-pressed="${x.status===n}">${esc(n)}</button>`).join("")}</div>
+<div class="fds"><label>Tier<select data-tier="${f.id}">${TIERS.map(t=>`<option value="${t}" ${x.tier===t?"selected":""}>${t||"Not set"}</option>`).join("")}</select></label>${FIELDS.map(([k,l,ty])=>`<label class="${k==="contact"?"wide":""}">${l}<input type="${ty}" ${ty==="number"?'min="0" step="0.01" inputmode="decimal"':""} data-fd="${f.id}" data-k="${k}" value="${esc(x.fields[k]||"")}"></label>`).join("")}</div>
+<textarea id="nt-${f.id}" data-nt="${f.id}" placeholder="Notes: screener password, what the programmer said, who you met, next steps…" aria-label="Notes for ${esc(f.n)}">${esc(x.notes)}</textarea>
+<div class="links"><a class="sub" href="${esc(f.u)}" target="_blank" rel="noopener">Submit</a><button class="btn" style="background:var(--chip);color:var(--ink);min-height:40px" data-star="${f.id}">Remove</button></div>
+</div><div class="cl"><h4>What every submission needs</h4>${items.slice(0,COMMON.length).map(box).join("")}<h4>What ${esc(f.n)} asks for</h4>${items.slice(COMMON.length).map(box).join("")}${x.status==="Approved"?`<h4>Once you're in (${aft.filter(([k])=>x.checks[k]).length} of ${aft.length})</h4>${aft.map(box).join("")}`:""}</div></article>`;
+  }).join("");
+}
+
+function renderBoard(){
+  const list=F.filter(f=>it(f.id).saved);
+  $("#board").innerHTML=ST.map(([n,bg,fg],i)=>{
+    const cards=list.filter(f=>it(f.id).status===n);
+    return `<div class="col"><h3 style="background:${bg};color:${fg}">${esc(n)}<span>${cards.length}</span></h3>${cards.map(f=>`<div class="tk"><b>${esc(f.n)}</b><span class="muted">${esc(dlText(f))}</span><br>${i<4?`<button data-next="${f.id}">Next stage →</button>`:""}</div>`).join("")||`<p class="muted" style="font-size:13px;padding:0 6px">${list.length?"None here":"Save festivals to see them here"}</p>`}</div>`;
+  }).join("");
+}
+
+function renderEvents(){
+  $("#ev").innerHTML=E.map(([n,t,w,p,c,why,u])=>`<article><span class="pill" style="background:var(--chip);align-self:flex-start">${esc(t)}</span><h3>${esc(n)}</h3><div class="meta">${esc(w)} · ${esc(p)}</div><div style="font-size:14px;font-weight:600">${esc(c)}</div><p style="margin:0;font-size:15px">${esc(why)}</p><a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Details</a></article>`).join("");
+}
+
+function renderAll(){renderHome();renderGrid();renderSaved();renderBoard();renderPrep();renderSide()}
+
+const money=n=>"$"+(Math.round(n*100)/100).toLocaleString("en-US");
+const spentNow=()=>F.filter(f=>it(f.id).saved).reduce((a,f)=>a+(parseFloat(it(f.id).fields.paid)||0),0);
+function reminders(){
+  const out=[],saved=F.filter(f=>it(f.id).saved);
+  saved.forEach(f=>{
+    const x=it(f.id),st=x.status,pre=st==="Not started"||st==="Planning";
+    const keys=[...COMMON.map((t,i)=>"c"+i),...f.need.map((t,i)=>"n"+i)],left=keys.filter(k=>!x.checks[k]).length;
+    if(pre&&f.dl){const n=days(f.dl);
+      if(n>=0&&n<=21)out.push([n<=7?0:1,n,`<b>${esc(f.n)}</b>: deadline ${n===0?"today":"in "+n+" day"+(n===1?"":"s")} (${esc(fmt(f.dl))}, ${esc(f.fee)})${left?` · ${left} checklist item${left===1?"":"s"} left`:" · ready to submit"}`]);
+      else if(n<0)out.push([1,99,`<b>${esc(f.n)}</b>: the ${esc(fmt(f.dl))} deadline passed. Check the later ones under Rules, prizes and all deadlines.`])}
+    if(pre&&!f.dl)out.push([2,200,`<b>${esc(f.n)}</b>: ${esc(f.dlt||"dates TBA")}. Check back for the 2027 call.`]);
+    if(st==="Applied"||st==="Pending"){
+      if(/^\d{4}-\d{2}-\d{2}$/.test(x.fields.notify||"")){const n=days(x.fields.notify);
+        if(n<0)out.push([0,n,`<b>${esc(f.n)}</b>: decision date passed (${esc(fmt(x.fields.notify))}). Check FilmFreeway and update the status.`]);
+        else if(n<=14)out.push([1,n,`<b>${esc(f.n)}</b>: decision expected ${n===0?"today":"in "+n+" day"+(n===1?"":"s")}.`])}
+      else out.push([2,150,`<b>${esc(f.n)}</b>: add the decision date so you get a reminder.`])}
+    if(st==="Approved"){const l=AFTER.filter((t,i)=>!x.checks["a"+i]).length;if(l)out.push([0,-1,`<b>${esc(f.n)}</b>: you're in. ${l} of ${AFTER.length} festival prep items left.`])}
+  });
+  const kt=KIT.flatMap(g=>g[1]).length,kd=Object.values(kitS().checks).filter(Boolean).length;
+  if(saved.length&&kd<kt)out.push([1,120,`<a href="#prep">Release kit</a>: ${kd} of ${kt} ready. Finish it before your first deadline.`]);
+  const b=parseFloat(me().budget),sp=spentNow();
+  if(b>0&&sp>b)out.push([0,0,`Fees are ${money(sp-b)} over your ${money(b)} budget.`]);
+  return out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+}
+function remHTML(r){return r.length?r.map(([u,,h])=>`<div class="rm${u===0?" hot":""}"><i></i><span>${h}</span></div>`).join(""):`<p class="meta" style="margin:0">${F.some(f=>it(f.id).saved)?"Nothing urgent. You're on track.":"Save festivals and reminders show up here."}</p>`}
+function renderSide(){
+  const r=reminders(),h=remHTML(r);$("#rem").innerHTML=h;$("#rem2").innerHTML=h;
+  const hot=r.filter(x=>x[0]===0).length,nr=$("#nRem");nr.textContent=hot;nr.hidden=!hot;
+  const b=parseFloat(me().budget),sp=spentNow();
+  $("#spent").textContent=money(sp);$("#budBar").style.width=(b>0?Math.min(100,sp*100/b):0)+"%";
+  $("#budNote").textContent=b>0?(sp>b?`Over budget by ${money(sp-b)}.`:`${money(b-sp)} left.`):"Enter what you paid on each festival below. Release budgets often put 10–15% toward fees.";
+  const bi=$("#budget");if(document.activeElement!==bi)bi.value=me().budget||"";
+}
+function renderPrep(){
+  const k=kitS().checks;let tot=0,dn=0;
+  $("#kit").innerHTML=KIT.map(([g,l])=>`<h4>${esc(g)}</h4>`+l.map((t,i)=>{const key=g.replace(/\W/g,"")+i;tot++;if(k[key])dn++;return `<label class="${k[key]?"done":""}"><input type="checkbox" data-kit="${key}" ${k[key]?"checked":""}><span>${esc(t)}</span></label>`}).join("")).join("");
+  $("#kitPc").textContent=`· ${dn} of ${tot}`;$("#kitBar").style.width=Math.round(dn*100/tot)+"%";
+}
+
+function clean(id,v){
+  if(!v||typeof v!=="object")return null;
+  const str=(x,n)=>typeof x==="string"?x.slice(0,n):"";
+  if(id==="prepkit"){const c={};Object.entries(v.checks||{}).forEach(([a,b])=>{if(/^\w{1,40}$/.test(a))c[a]=!!b});return {checks:c}}
+  if(id==="settings")return {budget:String(v.budget??"").slice(0,12).replace(/[^\d.]/g,"")};
+  const o=blank();o.saved=!!v.saved;o.status=ST.some(s=>s[0]===v.status)?v.status:"Not started";o.notes=str(v.notes,5000);o.tier=TIERS.includes(v.tier)?v.tier:"";
+  Object.entries(v.checks||{}).forEach(([a,b])=>{if(/^[cna]\d{1,2}$/.test(a))o.checks[a]=!!b});
+  FIELDS.forEach(([k])=>{if(v.fields&&v.fields[k]!=null)o.fields[k]=String(v.fields[k]).slice(0,500)});
+  return o;
+}
+function backup(){
+  const data={};Object.keys(S).forEach(k=>{if(okKey(k))data[k]=S[k]});
+  return JSON.stringify({app:"festrun27",version:1,exported:new Date().toISOString(),data},null,1);
+}
+const msg=t=>{$("#dataMsg").textContent=t};
+function importText(txt){
+  let o;try{o=JSON.parse(txt)}catch(e){msg("That isn't a valid backup. Check you copied the whole thing.");return}
+  const d=o&&o.app==="festrun27"&&o.data?o.data:o;
+  if(!d||typeof d!=="object"||!Object.keys(d).some(okKey)){msg("No festival data found in that backup.");return}
+  let n=0;Object.entries(d).forEach(([k,v])=>{if(!okKey(k))return;const c=clean(k,v);if(!c)return;S[k]=c;persist(k);if(byId[k]&&c.saved)n++});
+  renderAll();msg(`Imported. ${n} saved festival${n===1?"":"s"} restored.`);
+}
+let dlNs;
+async function download(name,type,body){
+  try{if(dlNs===undefined)dlNs=await Promise.race([window.claude?.use?.("downloads")??null,new Promise(r=>setTimeout(()=>r(null),3000))]);}catch(e){dlNs=null}
+  if(dlNs){try{await dlNs.save({filename:name,data:body});return true}catch(e){return false}}
+  if(window.self!==window.parent)return false;
+  try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([body],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);return true}catch(e){return false}
+}
+const icsEsc=t=>String(t).replace(/\\/g,"\\\\").replace(/[,;]/g,m=>"\\"+m).replace(/\n/g,"\\n");
+function ics(){
+  const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Festival Run 27//EN","CALSCALE:GREGORIAN"],stamp=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+  const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+  const ev=(uid,date,title,desc,alarm)=>{const d=pd(date),e=pd(date);e.setDate(e.getDate()+1);
+    L.push("BEGIN:VEVENT","UID:"+uid+"@festrun27","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+ymd(d),"DTEND;VALUE=DATE:"+ymd(e),"SUMMARY:"+icsEsc(title),"DESCRIPTION:"+icsEsc(desc),"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(title),"TRIGGER:-P"+alarm+"D","END:VALARM","END:VEVENT")};
+  let n=0;F.filter(f=>it(f.id).saved).forEach(f=>{const x=it(f.id);
+    if(f.dl&&days(f.dl)>=0){ev(f.id+"-dl",f.dl,"Deadline: "+f.n,f.fee+" · "+(f.u||""),3);n++}
+    if(x.fields.notify&&/^\d{4}-\d{2}-\d{2}$/.test(x.fields.notify)&&days(x.fields.notify)>=0){ev(f.id+"-dec",x.fields.notify,"Decision expected: "+f.n,"Check FilmFreeway and update your status",0);n++}});
+  L.push("END:VCALENDAR");
+  const fold=l=>{const b=new TextEncoder();let out="",cur="";for(const ch of l){if(b.encode(cur+ch).length>(out?74:75)){out+=(out?"\r\n ":"")+cur;cur=ch}else cur+=ch}return out?out+"\r\n "+cur:cur};
+  for(let i=0;i<L.length;i++)L[i]=fold(L[i]);
+  if(!n){msg("No upcoming deadlines on your saved festivals yet.");return}
+  download("festival-run-27-deadlines.ics","text/calendar",L.join("\r\n")).then(ok=>msg(ok?`Calendar file with ${n} date${n===1?"":"s"} downloaded, with an alert 3 days before each deadline. Open it to add them to your calendar.`:"The download didn't go through. Try again."));
+}
+$("#exp").onclick=async()=>msg(await download("festival-run-27-backup.json","application/json",backup())?"Backup downloaded. Import it on any device to pick up where you left off.":"The download didn't go through. Use Copy backup instead.");
+$("#cpy").onclick=async()=>{const t=backup();try{await navigator.clipboard.writeText(t);msg("Backup copied. Paste it into a note or message to keep it.")}catch(e){const ta=$("#impText");ta.value=t;ta.closest("details").open=true;ta.select();msg("Copying is blocked here, so the backup is in the box below. Select it all and copy.")}};
+$("#impFile").onchange=e=>{const f=e.target.files[0];if(!f)return;if(f.size>2e6){msg("That file is too big to be a backup.");e.target.value="";return}f.text().then(importText,()=>msg("Couldn't read that file."));e.target.value=""};
+$("#impGo").onclick=()=>{const t=$("#impText").value.trim();if(t)importText(t);else msg("Paste a backup into the box first.")};
+$("#ics").onclick=ics;
+
+function show(){
+  const v=(location.hash||"#home").slice(1);
+  const ok=["home","festivals","saved","board","prep","events"].includes(v)?v:"home";
+  document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="v-"+ok);
+  document.querySelectorAll("nav a").forEach(a=>{if(a.dataset.v===ok)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  window.scrollTo(0,0);
+}
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-star],[data-st],[data-next],[data-open]");if(!t)return;
+  if(t.dataset.star){const x=it(t.dataset.star);x.saved=!x.saved;persist(t.dataset.star);renderAll();return}
+  if(t.dataset.st){it(t.dataset.st).status=t.dataset.v;persist(t.dataset.st);renderAll();return}
+  if(t.dataset.next){const x=it(t.dataset.next);const i=ST.findIndex(s=>s[0]===x.status);x.status=ST[Math.min(i+1,4)][0];persist(t.dataset.next);renderAll();return}
+  if(t.dataset.open){e.preventDefault();$("#q").value="";$("#fRegion").value="";$("#fList").value="";$("#fOpen").value="";renderGrid();location.hash="festivals";setTimeout(()=>{const el=$("#f-"+t.dataset.open);if(el){el.scrollIntoView({block:"center"});el.querySelector("details").open=true}},50)}
+});
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.ck){const x=it(t.dataset.ck);x.checks[t.dataset.k]=t.checked;persist(t.dataset.ck);renderSaved();renderBoard();renderSide()}
+  if(t.dataset.kit){kitS().checks[t.dataset.kit]=t.checked;persist("prepkit");renderPrep();renderSide()}
+  if(t.dataset.tier){it(t.dataset.tier).tier=t.value;persist(t.dataset.tier)}
+  if(t.dataset.fd)renderSide();
+  if(["fRegion","fList","fOpen","fSort"].includes(t.id))renderGrid();
+});
+document.addEventListener("input",e=>{
+  if(e.target.id==="q")renderGrid();
+  if(e.target.dataset.nt){it(e.target.dataset.nt).notes=e.target.value.slice(0,5000);persist(e.target.dataset.nt)}
+  if(e.target.dataset.fd){it(e.target.dataset.fd).fields[e.target.dataset.k]=e.target.value.slice(0,500);persist(e.target.dataset.fd);if(e.target.dataset.k==="paid")renderSide()}
+  if(e.target.id==="budget"){me().budget=e.target.value.slice(0,12);persist("settings");renderSide()}
+});
+window.addEventListener("hashchange",show);
+
+renderAll();renderEvents();show();
+
+(async()=>{
+  try{
+    const u=await window.claude?.use?.("user");const d=await window.claude?.use?.("db");
+    if(!u||!d)return;
+    uid=await u.id();if(!uid)return;db=d;
+    $("#saveNote").textContent="Your saves, statuses, checklists, notes and kit are private to you and follow you to any device where you're signed in.";
+    db.collection("data/users/"+uid).onSnapshot(snap=>{
+      if(snap.metadata?.fromCache&&!snap.docs.length)return;
+      snap.docs.forEach(doc=>{if(okKey(doc.id)&&!pending[doc.id]){const c=clean(doc.id,doc.data());if(c)S[doc.id]=c}});
+      try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+      const a=document.activeElement;const nt=a&&a.dataset&&(a.dataset.nt||a.dataset.fd||a.dataset.tier);
+      renderHome();renderGrid();renderBoard();renderPrep();renderSide();if(!nt)renderSaved();
+    },()=>{});
+  }catch(e){}
+})();
+}
+</script>
+</body>
+</html>
